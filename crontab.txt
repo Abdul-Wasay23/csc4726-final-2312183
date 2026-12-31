@@ -1,0 +1,2 @@
+30 2 * * * /bin/bash /home/wasay/csc4726-final-2312183/backup.sh sales183
+30 2 * * * /bin/bash /home/wasay/csc4726-final-2312183/backup.sh hr183
